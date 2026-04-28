@@ -1,0 +1,494 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Contact Jalia Bakery – artisan breads, pastries, and cakes. Get in touch for orders, inquiries, and store information.">
+  <title>Jalia Bakery | Contact Us</title>
+  <!-- Google Fonts + Font Awesome 6 (free CDN) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fefaf5;  /* soft warm backdrop */
+      color: #2e241f;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+      background: linear-gradient(120deg,pink,hsl(0, 0%, 10%));
+    }
+
+    :root {
+      --brown-deep: #5e2e1c;
+      --brown-warm: #8b5a2b;
+      --cream: #fff3e6;
+      --gold-soft: #e9c46a;
+      --sand: #f4e1c1;
+      --shadow-sm: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.02);
+      --shadow-md: 0 20px 30px -12px rgba(0, 0, 0, 0.1);
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    /* navigation */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 1.5rem 0 1rem 0;
+      border-bottom: 2px solid #f0e2d0;
+    }
+
+    .logo h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.9rem;
+      font-weight: 600;
+      letter-spacing: -0.5px;
+      color: var(--brown-deep);
+    }
+
+    .logo span {
+      font-size: 0.9rem;
+      font-weight: 400;
+      display: block;
+      color: #a5673f;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #4b3621;
+      transition: 0.2s ease;
+      font-size: 1rem;
+    }
+
+    .nav-links a:hover,
+    .nav-links .active {
+      color: white;
+      border-bottom: 2px solid var(--gold-soft);
+      padding-bottom: 4px;
+    }
+
+    .page-header {
+      text-align: center;
+      padding: 3rem 0 1.5rem 0;
+    }
+
+    .page-header h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      font-weight: 600;
+      color: #3e2a21;
+      letter-spacing: -0.3px;
+    }
+
+    .page-header p {
+      font-size: 1.1rem;
+      color: hwb(24 27% 67%);
+      max-width: 600px;
+      margin: 0.8rem auto 0;
+    }
+
+    /* main contact grid */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 2.5rem;
+      margin: 2rem 0 4rem 0;
+    }
+
+    .info-card {
+      background: hsl(60, 100%, 90%);
+      padding: 2rem 1.8rem;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease;
+      height: 100%;
+      border: 1px solid #f8eadb;
+      border-radius: 25px;
+    }
+
+    .info-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .info-title {
+      font-size: 1.7rem;
+      font-weight: 600;
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #5e2e1c;
+    }
+
+    .info-title i {
+      font-size: 2rem;
+      color: var(--brown-warm);
+    }
+
+    .contact-detail {
+      margin-bottom: 1.8rem;
+    }
+
+    .contact-detail h3 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #3e2a21;
+    }
+
+    .contact-detail h3 i {
+      width: 28px;
+      color: #b97f44;
+      font-size: 1.2rem;
+    }
+
+    .contact-detail p, .contact-detail a {
+      color: #5e4b38;
+      text-decoration: none;
+      font-weight: 400;
+      margin-left: 38px;
+      transition: 0.2s;
+    }
+
+    .contact-detail a:hover {
+      color: #b55a2a;
+      text-decoration: underline;
+    }
+
+    .hours-list {
+      margin-left: 38px;
+      list-style: none;
+    }
+
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.4rem 0;
+      border-bottom: 1px dashed #eedbcb;
+    }
+
+    .social-icons {
+      margin-top: 2rem;
+      display: flex;
+      gap: 1.2rem;
+      margin-left: 38px;
+    }
+
+    .social-icons a {
+      background: #f7ede4;
+      width: 42px;
+      height: 42px;
+      border-radius: 60px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #7a4b2c;
+      transition: all 0.2s;
+      font-size: 1.3rem;
+    }
+
+    .social-icons a:hover {
+      background: var(--brown-warm);
+      color: white;
+      transform: scale(1.05);
+    }
+
+    .form-card {
+      background: hsl(60, 100%, 90%);
+      border-radius: 32px;
+      padding: 2rem 1.8rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #f8eadb;
+    }
+
+    .form-group {
+      margin-bottom: 1.4rem;
+    }
+
+    label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 0.5rem;
+      color: #4e3625;
+    }
+
+    label i {
+      margin-right: 8px;
+      color: #b97f44;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 0.9rem 1rem;
+      border-radius: 20px;
+      border: 1.5px solid #f0e0d2;
+      background: #fefcf9;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      transition: all 0.2s;
+    }
+
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: #c58f5e;
+      box-shadow: 0 0 0 3px rgba(197, 143, 94, 0.2);
+      background: white;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 110px;
+    }
+
+    .btn-submit {
+      background: #8b5a2b;
+      color: white;
+      border: none;
+      padding: 0.9rem 1.8rem;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      width: 100%;
+      transition: 0.2s;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .btn-submit:hover {
+      background: #6f451f;
+      transform: scale(0.98);
+    }
+
+    .form-message {
+      margin-top: 1.2rem;
+      padding: 0.8rem;
+      border-radius: 28px;
+      text-align: center;
+      font-weight: 500;
+      background: #f9f0e6;
+      display: none;
+    }
+
+    .form-message.success {
+      background: #e4f5e8;
+      color: #2b6e3c;
+      border-left: 5px solid #3a9b4e;
+      display: block;
+    }
+
+    .form-message.error {
+      background: #ffe9e9;
+      color: #b13e3e;
+      border-left: 5px solid #e25c5c;
+      display: block;
+    }
+
+    /* direction block (map link) */
+    .direction-block {
+      margin-top: 2rem;
+      background: #fcf5ed;
+      border-radius: 28px;
+      padding: 1rem 1.8rem;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .direction-block p {
+      margin: 0;
+      font-weight: 500;
+    }
+
+    .direction-block a {
+      background: #e9dbc9;
+      padding: 0.6rem 1.5rem;
+      border-radius: 50px;
+      text-decoration: none;
+      color: #5e2e1c;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+
+    .direction-block a i {
+      margin-right: 8px;
+    }
+
+    .direction-block a:hover {
+      background: #d6c3ad;
+      color: #3a2418;
+    }
+
+    footer {
+      background: #ede3d7;
+      margin-top: 3rem;
+      padding: 2rem 0;
+      text-align: center;
+      border-radius: 40px 40px 0 0;
+      color: #5a3e2c;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #dfcfbe;
+      margin: 1rem 0;
+    }
+
+    @media (max-width: 900px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+      .navbar {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+      }
+      .nav-links {
+        gap: 1.5rem;
+      }
+      .page-header h2 {
+        font-size: 2.2rem;
+      }
+    }
+
+    @media (max-width: 550px) {
+      .container {
+        padding: 0 1.2rem;
+      }
+      .info-card, .form-card {
+        padding: 1.5rem;
+      }
+      .hours-list li {
+        flex-direction: column;
+        gap: 4px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="navbar">
+      <div class="logo">
+        <h1>Jalia cakes <span>handcrafted with love</span></h1>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">products</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="page-header">
+      <h2>Let’s bake a connection</h2>
+      <p>Questions, custom orders, or just want to say hello — we’d love to hear from you.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="info-card">
+        <div class="info-title">
+          <i class="fas fa-store"></i>
+          <span>Jalia’s cakes</span>
+        </div>
+        <div class="contact-detail">
+          <h3><i class="fas fa-map-marker-alt"></i> Visit our bakery</h3>
+          <p>142 Sweet Dough Avenue,<br>Pastry District, NYC 10013</p>
+        </div>
+        <div class="contact-detail">
+          <h3><i class="fas fa-phone-alt"></i> Call & orders</h3>
+          <p><a href="tel:+12125556789">+1 (212) 555 6789</a></p>
+        </div>
+        <div class="contact-detail">
+          <h3><i class="fas fa-envelope"></i> Email us</h3>
+          <p><a href="mailto:hello@jaliacakes.com">hello@jaliabakery.com</a></p>
+        </div>
+        <div class="contact-detail">
+          <h3><i class="far fa-clock"></i> Opening hours</h3>
+          <ul class="hours-list">
+            <li><span>Monday – Friday</span> <span>7:00 AM – 8:00 PM</span></li>
+            <li><span>Saturday</span> <span>8:00 AM – 9:00 PM</span></li>
+            <li><span>Sunday</span> <span>8:00 AM – 3:00 PM</span></li>
+            <li><span>Holidays</span> <span>9:00 AM – 2:00 PM</span></li>
+          </ul>
+        </div>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <div class="direction-block">
+          <p><i class="fas fa-location-dot"></i> Need directions?</p>
+          <a href="https://maps.google.com/?q=142+Sweet+Dough+Avenue+NYC" target="_blank" rel="noopener noreferrer"><i class="fas fa-map"></i> Get directions</a>
+        </div>
+      </div>
+      <div class="form-card">
+        <div class="info-title" style="margin-bottom: 0.8rem;">
+          <i class="fas fa-pen-fancy"></i>
+          <span>Send us a note</span>
+        </div>
+        <p style="margin-bottom: 1.5rem; color: #6a4e38;">We’ll reply within 24h — fresh bread thoughts only!</p>
+        
+        <form id="contactForm" action="#" method="POST">
+          <div class="form-group">
+            <label><i class="fas fa-user"></i> Full name *</label>
+            <input type="text" id="name" name="name" placeholder="e.g., Amira Johnson" required>
+          </div>
+          <div class="form-group">
+            <label><i class="fas fa-envelope"></i> Email address *</label>
+            <input type="email" id="email" name="email" placeholder="hello@example.com" required>
+          </div>
+          <div class="form-group">
+            <label><i class="fas fa-tag"></i> Subject (optional)</label>
+            <input type="text" id="subject" name="subject" placeholder="Order inquiry / Custom cake / Collaboration">
+          </div>
+          <div class="form-group">
+            <label><i class="fas fa-comment-dots"></i> Your message *</label>
+            <textarea id="message" name="message" placeholder="Tell us about your cravings, special orders, or feedback..." required></textarea>
+          </div>
+          <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Send message</button>
+          <div id="formFeedback" class="form-message"></div>
+        </form>
+        <p style="font-size: 0.75rem; margin-top: 1.2rem; text-align: center; color: #a48364;"><i class="fas fa-lock"></i> Your info is safe with us — we love bakers & bread lovers.</p>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <div class="container">
+      <p><i class="fas fa-bread-slice"></i> Jalia cakes — artisan sourdough, buttery croissants & unforgettable cakes</p>
+      <p style="margin-top: 0.5rem;">&copy; 2025 Jalia cakes. All the love, baked fresh daily.</p>
+    </div>
+  </footer>
+</body>
+</html>
